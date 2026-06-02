@@ -1,0 +1,13 @@
+name: axiom-official/ts-mutate
+version: 0.1.0
+language: typescript
+nodes:
+    - name: AddNode
+      input: Pulse
+      output: Pulse
+      mutation_capable: true
+imports:
+    - package: axiom-official/mutation-demo-messages
+      version: 0.1.0
+      messages:
+        - Pulse
