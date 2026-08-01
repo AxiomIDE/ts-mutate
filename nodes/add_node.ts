@@ -12,7 +12,7 @@ import { AxiomContext } from '../gen/axiomContext';
  *   ax.reflection, ax.mutation. Node code never talks to the platform directly.
  */
 export function addNode(ax: AxiomContext, input: Pulse): Pulse {
-  const newIid = ax.mutation.flow.addNode('axiom-official/identity-demo', '0.1.0');
+  const newIid = ax.mutation.flow.addNode('axiom-official/identity-demo', '0.1.0', 'Identity');
   const current = ax.reflection.flow.position.currentInstance;
   ax.mutation.flow.addEdge(current, newIid);
 
